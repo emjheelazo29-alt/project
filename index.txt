@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday luvvv 💖</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      text-align: center;
+      padding: 40px;
+      color: #fff;
+      animation: fadeIn 2s ease-in;
+      position: relative;
+      overflow-x: hidden;
+
+      /* Futuristic animated gradient background */
+      background: linear-gradient(-45deg, #0f0c29, #302b63, #24243e, #1a1a2e);
+      background-size: 400% 400%;
+      animation: gradientBG 20s ease infinite;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      font-size: 2.8em;
+      color: #00fff7;
+      margin-bottom: 20px;
+      text-shadow: 0 0 15px #00fff7;
+    }
+
+    img {
+      max-width: 280px;
+      border-radius: 16px;
+      box-shadow: 0 0 25px #00fff7;
+      margin-bottom: 30px;
+      animation: fadeIn 2s ease-in;
+    }
+
+    .heart {
+      position: absolute;
+      bottom: -40px;
+      font-size: 24px;
+      color: #ff00ff;
+      animation: floatUp 6s infinite ease-in;
+      text-shadow: 0 0 10px #ff00ff;
+    }
+
+    .heart:nth-child(1) { left: 20%; animation-delay: 0s; }
+    .heart:nth-child(2) { left: 40%; animation-delay: 1s; }
+    .heart:nth-child(3) { left: 60%; animation-delay: 2s; }
+    .heart:nth-child(4) { left: 80%; animation-delay: 3s; }
+
+    @keyframes floatUp {
+      0% { transform: translateY(0) scale(1); opacity: 1; }
+      100% { transform: translateY(-600px) scale(1.5); opacity: 0; }
+    }
+
+    /* Popup styles */
+    .popup {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: rgba(20,20,40,0.9);
+      padding: 20px;
+      border-radius: 16px;
+      border: 2px solid #00fff7;
+      box-shadow: 0 0 30px #00fff7;
+      text-align: center;
+      z-index: 1000;
+      animation: sparkle 2s infinite;
+      max-width: 90%;
+    }
+
+    .popup h2 {
+      color: #00fff7;
+      margin-bottom: 10px;
+      text-shadow: 0 0 10px #00fff7;
+    }
+
+    .popup p {
+      color: #fff;
+      font-size: 1.1em;
+      line-height: 1.5em;
+    }
+
+    @keyframes sparkle {
+      0% { box-shadow: 0 0 10px #00fff7; }
+      50% { box-shadow: 0 0 30px #ff00ff; }
+      100% { box-shadow: 0 0 10px #00fff7; }
+    }
+
+    /* Twinkling stars */
+    .star {
+      position: absolute;
+      width: 3px;
+      height: 3px;
+      background: #00fff7;
+      border-radius: 50%;
+      opacity: 0.8;
+      animation: twinkle 2s infinite;
+    }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.2; }
+      50% { opacity: 1; }
+    }
+
+    /* Sparkle trail effect */
+    .trail {
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      background: #ff00ff;
+      border-radius: 50%;
+      pointer-events: none;
+      animation: fadeTrail 1s forwards;
+    }
+
+    @keyframes fadeTrail {
+      from { opacity: 1; transform: scale(1); }
+      to { opacity: 0; transform: scale(2); }
+    }
+  </style>
+</head>
+<body>
+  <h1>Happy Birthday, luvvv 💖</h1>
+
+  <!-- Your uploaded photo -->
+  <img src="photo2.JPG" alt="Our photo together" />
+
+  <!-- Auto-playing background music -->
+  <audio id="bgmusic" loop>
+    <source src="song.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Floating hearts -->
+  <div class="heart">💖</div>
+  <div class="heart">💖</div>
+  <div class="heart">💖</div>
+  <div class="heart">💖</div>
+
+  <!-- First Popup message -->
+  <div id="popup1" class="popup">
+    <h2>🎉 Happy Birthday, luvvv! 🎉</h2>
+    <p>
+      Today, December 9, is not just your birthday — it’s also the day we celebrate
+      our 1 year and 9 months together. Every moment with you has been magical,
+      and I’m so grateful for the love, laughter, and memories we’ve shared.
+      <br><br>
+      You are my best friend, my safe place, and my forever luvvv. I promise to
+      keep cherishing you, supporting you, and making you smile every single day.
+      <br><br>
+      No matter where life takes us, I’ll always be by your side — through every
+      challenge, every joy, and every dream we chase together. You are my heart,
+      my inspiration, and the most beautiful part of my world.
+      <br><br>
+      Happy Birthday, luvvv 💖 Here’s to many more anniversaries, surprises,
+      and endless love. I love you more than words can ever say.
+    </p>
+  </div>
+
+  <!-- Second Popup message -->
+  <div id="popup2" class="popup" style="display:none;">
+    <h2>💫 Surprise, luvvv 💫</h2>
+    <p>
+      I just want to remind you again…  
+      I’ll love you forever, luvvv 💖  
+      No matter what, you’ll always be my everything.
+    </p>
+  </div>
+
+  <!-- Twinkling stars -->
+  <div class="star" style="top:10%; left:15%; animation-delay:0s;"></div>
+  <div class="star" style="top:20%; left:70%; animation-delay:1s;"></div>
+  <div class="star" style="top:40%; left:30%; animation-delay:0.5s;"></div>
+  <div class="star" style="top:60%; left:80%; animation-delay:1.5s;"></div>
+  <div class="star" style="top:75%; left:50%; animation-delay:2s;"></div>
+  <div class="star" style="top:85%; left:20%; animation-delay:2.5s;"></div>
+
+  <script>
+    // Show first popup, then fade out after 10 seconds
+    window.addEventListener('load', () => {
+      const popup1 = document.getElementById('popup1');
+      popup1.style.display = 'block';
+      setTimeout(() => {
+        popup1.style.display = 'none';
+      }, 10000); // 10 seconds
+
+      // Show second popup after 30 seconds
+      setTimeout(() => {
+        const popup2 = document.getElementById('popup2');
+        popup2.style.display = 'block';
+        setTimeout(() => {
+          popup2.style.display = 'none';
+        }, 8000); // show for 8 seconds
+      }, 30000); // appear after 30 seconds
+
+      // Try to play music automatically, fallback to tap if blocked
+      const music = document.getElementById('bgmusic');
+      const playPromise = music.play();
+      if (playPromise !== undefined) {
+        playPromise.catch(() => {
+          document.body.addEventListener('touchstart', () => {
+            music.play();
+          }, { once: true });
+        });
+      }
+    });
+
+    // Sparkle trail effect on tap/click
+    document.addEventListener('click', (e) => {
